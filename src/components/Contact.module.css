@@ -1,0 +1,18 @@
+.section {
+    padding: 8rem 0;
+    text-align: center;
+    background: radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.05) 0%, transparent 50%);
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.text {
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    color: #94a3b8;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
